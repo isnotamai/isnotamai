@@ -2,7 +2,11 @@
 
 # 👋 Hello, I'm amai
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=500&lines=Building+digital+solutions+for+fun;Full-stack+Explorer+%26+Creator;One+commit+at+a+time" alt="Typing SVG" />
+<pre>
+╔═══════════════════════════════════╗
+║  Developer • Creator • Explorer   ║
+╚═══════════════════════════════════╝
+</pre>
 
 *A developer passionate about crafting seamless digital experiences and innovative tools.*
 
