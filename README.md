@@ -8,7 +8,7 @@
 ╚═══════════════════════════════════╝
 </pre>
 
-*A developer passionate about crafting seamless digital experiences and innovative tools.*
+*Making cool stuff.*
 
 ---
 
